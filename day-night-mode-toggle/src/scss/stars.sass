@@ -1,0 +1,81 @@
+@use 'sass:math'
+
+$side: 28px
+$radius: math.div($side, 2)
+$bg-color: #3a465f
+$color: #f5c610
+
+
+#star-container
+    width: 1px
+    height: 1px
+    position: absolute
+
+    &.day
+        left: -230px
+        opacity: 0
+        transition: left 0.8s, opacity 0.1s 0.8s
+
+    &.night
+        left: 0px
+        opacity: 100%
+        transition: opacity 0.5s 0.8s
+
+
+
+.star
+    overflow: unset
+    height: $side
+    width: $side
+    left: 100px
+    top: 20px
+    background-color: $color
+    position: absolute
+
+    &::before
+        content: ""
+        background-color: transparent
+        width: $radius
+        height: $radius
+        position: absolute
+        bottom: -$radius
+        right: 0px
+        box-shadow: 0 #{-$radius} 0 0 $bg-color
+        border-top-left-radius: $radius
+
+    &::after
+        content: ""
+        width: $radius
+        height: $radius
+        position: absolute
+        background-color: transparent
+        top: -$radius
+        border-bottom-right-radius: $radius
+        box-shadow: 0 $radius 0 0 $bg-color
+
+    .star-inner
+        height: 2px
+        width: 2px
+        background-color: transparent
+
+        &::after
+            content: ""
+            height: $radius
+            width: $radius
+            background-color: transparent
+            position: absolute
+            top: $side
+            border-top-right-radius: $radius
+            box-shadow: 0 #{-$radius} 0 0 $bg-color
+
+        &::before
+            content: ""
+            height: $radius
+            width: $radius
+            background-color: transparent
+            position: absolute
+            top: -$radius
+            right: 0px
+            border-bottom-left-radius: $radius
+            box-shadow: 0 $radius 0 0 $bg-color
+            

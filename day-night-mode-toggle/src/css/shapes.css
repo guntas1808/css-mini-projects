@@ -1,0 +1,140 @@
+@property --curve-radius {
+  initial-value: 50px;
+  inherits: false;
+  syntax: "<length>";
+}
+div.cloud-container {
+  height: 250px;
+  width: 100%;
+  margin: auto;
+  background-color: transparent;
+  position: absolute;
+  overflow: hidden;
+}
+div.cloud-container.night {
+  top: 100px;
+  transition: top 0.6s;
+}
+div.cloud-container.day {
+  top: -100px;
+  transition: top 0.6s;
+  transition-delay: 0.6s;
+}
+div.cloud-container .fg-cloud {
+  background-color: white;
+}
+div.cloud-container .bg-cloud {
+  background-color: #9dc5f0;
+}
+div.cloud-container .cloud-curve {
+  position: absolute;
+  height: calc(2 * var(--curve-radius));
+  width: calc(2 * var(--curve-radius));
+  border-radius: var(--curve-radius);
+}
+div.cloud-container .cloud-curve#cloud-curve-1 {
+  --curve-radius: 50px;
+  left: 10px;
+  top: 100%;
+  z-index: 1;
+  transform: translateY(-25px);
+}
+div.cloud-container .cloud-curve#cloud-curve-2 {
+  --curve-radius: 50px;
+  left: 70px;
+  top: 100%;
+  z-index: 1;
+  transform: translateY(-40px);
+}
+div.cloud-container .cloud-curve#cloud-curve-3 {
+  --curve-radius: 50px;
+  left: 140px;
+  top: 100%;
+  z-index: 1;
+  transform: translateY(-50px);
+}
+div.cloud-container .cloud-curve#cloud-curve-4 {
+  --curve-radius: 40px;
+  left: 200px;
+  top: 100%;
+  z-index: 1;
+  transform: translateY(-40px);
+}
+div.cloud-container .cloud-curve#cloud-curve-5 {
+  --curve-radius: 50px;
+  left: 240px;
+  top: 100%;
+  z-index: 1;
+  transform: translateY(-50px);
+}
+div.cloud-container .cloud-curve#cloud-curve-6 {
+  --curve-radius: 50px;
+  left: 270px;
+  top: 100%;
+  z-index: 1;
+  transform: translateY(-70px);
+}
+div.cloud-container .cloud-curve#cloud-curve-7 {
+  --curve-radius: 70px;
+  left: 310px;
+  top: 100%;
+  z-index: 1;
+  transform: translateY(-130px);
+}
+div.cloud-container .cloud-bg-curve {
+  position: absolute;
+  height: calc(2 * var(--curve-radius));
+  width: calc(2 * var(--curve-radius));
+  border-radius: var(--curve-radius);
+}
+div.cloud-container .cloud-bg-curve#cloud-bg-curve-1 {
+  --curve-radius: 50px;
+  left: 5px;
+  top: 100%;
+  z-index: 0;
+  transform: translateY(-42px);
+}
+div.cloud-container .cloud-bg-curve#cloud-bg-curve-2 {
+  --curve-radius: 50px;
+  left: 70px;
+  top: 100%;
+  z-index: 0;
+  transform: translateY(-55px);
+}
+div.cloud-container .cloud-bg-curve#cloud-bg-curve-3 {
+  --curve-radius: 50px;
+  left: 140px;
+  top: 100%;
+  z-index: 0;
+  transform: translateY(-80px);
+}
+div.cloud-container .cloud-bg-curve#cloud-bg-curve-4 {
+  --curve-radius: 40px;
+  left: 200px;
+  top: 100%;
+  z-index: 0;
+  transform: translateY(-78px);
+}
+div.cloud-container .cloud-bg-curve#cloud-bg-curve-5 {
+  --curve-radius: 40px;
+  left: 230px;
+  top: 100%;
+  z-index: 0;
+  transform: translateY(-100px);
+}
+div.cloud-container .cloud-bg-curve#cloud-bg-curve-6 {
+  --curve-radius: 50px;
+  left: 270px;
+  top: 100%;
+  z-index: 0;
+  transform: translateY(-110px);
+}
+div.cloud-container .cloud-bg-curve#cloud-bg-curve-7 {
+  --curve-radius: 70px;
+  left: 310px;
+  top: 100%;
+  z-index: 0;
+  transform: translateY(-190px);
+}
+
+/*# sourceMappingURL=shapes.css.map */

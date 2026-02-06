@@ -1,0 +1,74 @@
+#star-container {
+  width: 1px;
+  height: 1px;
+  position: absolute;
+}
+#star-container.day {
+  left: -230px;
+  opacity: 0;
+  transition: left 0.8s, opacity 0.1s 0.8s;
+}
+#star-container.night {
+  left: 0px;
+  opacity: 100%;
+  transition: opacity 0.5s 0.8s;
+}
+
+.star {
+  overflow: unset;
+  height: 28px;
+  width: 28px;
+  left: 100px;
+  top: 20px;
+  background-color: #f5c610;
+  position: absolute;
+}
+.star::before {
+  content: "";
+  background-color: transparent;
+  width: 14px;
+  height: 14px;
+  position: absolute;
+  bottom: -14px;
+  right: 0px;
+  box-shadow: 0 -14px 0 0 #3a465f;
+  border-top-left-radius: 14px;
+}
+.star::after {
+  content: "";
+  width: 14px;
+  height: 14px;
+  position: absolute;
+  background-color: transparent;
+  top: -14px;
+  border-bottom-right-radius: 14px;
+  box-shadow: 0 14px 0 0 #3a465f;
+}
+.star .star-inner {
+  height: 2px;
+  width: 2px;
+  background-color: transparent;
+}
+.star .star-inner::after {
+  content: "";
+  height: 14px;
+  width: 14px;
+  background-color: transparent;
+  position: absolute;
+  top: 28px;
+  border-top-right-radius: 14px;
+  box-shadow: 0 -14px 0 0 #3a465f;
+}
+.star .star-inner::before {
+  content: "";
+  height: 14px;
+  width: 14px;
+  background-color: transparent;
+  position: absolute;
+  top: -14px;
+  right: 0px;
+  border-bottom-left-radius: 14px;
+  box-shadow: 0 14px 0 0 #3a465f;
+}
+
+/*# sourceMappingURL=stars.css.map */
